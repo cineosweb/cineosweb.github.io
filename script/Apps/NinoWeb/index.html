@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Nino Web is a curated starting point for learning websites and educational tools.">
+  <title>Nino Web | Learning Links</title>
+  <style>
+    :root {
+      color-scheme: dark;
+      font-family: Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+      background: #09121c;
+      color: #eef5fb;
+    }
+
+    * { box-sizing: border-box; }
+
+    body {
+      margin: 0;
+      min-height: 100vh;
+      background: radial-gradient(ellipse at 12% 0%, #173c4a 0, transparent 40%), #09121c;
+    }
+
+    main { width: min(100% - 32px, 980px); margin: 0 auto; padding: 48px 0 64px; }
+
+    .eyebrow {
+      color: #61d6c5;
+      font-size: .78rem;
+      font-weight: 750;
+      letter-spacing: .16em;
+      text-transform: uppercase;
+    }
+
+    h1 { margin: 8px 0 12px; font-size: clamp(2.4rem, 8vw, 4.5rem); letter-spacing: -.055em; }
+    .intro { max-width: 700px; color: #c1d0dd; font-size: 1.1rem; line-height: 1.7; }
+
+    .notice {
+      margin: 24px 0 40px;
+      padding: 16px 18px;
+      border: 1px solid #536e7c;
+      border-left: 4px solid #61d6c5;
+      border-radius: 12px;
+      background: #10202b;
+      color: #d6e5ed;
+      line-height: 1.6;
+    }
+
+    .notice strong { color: #fff; }
+    .resource-section { margin-top: 36px; }
+    h2 { margin: 0 0 14px; font-size: 1.35rem; }
+    .resource-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(230px, 1fr)); gap: 12px; }
+
+    .resource {
+      display: block;
+      min-height: 100px;
+      padding: 16px;
+      border: 1px solid #263b4b;
+      border-radius: 12px;
+      background: rgba(18, 35, 48, .88);
+      color: inherit;
+      text-decoration: none;
+      transition: border-color .16s ease, transform .16s ease, background .16s ease;
+    }
+
+    .resource:hover { transform: translateY(-2px); border-color: #61d6c5; background: #162d3c; }
+    .resource:focus-visible { outline: 3px solid #61d6c5 !important; outline-offset: 3px; }
+    .resource strong { display: block; margin-bottom: 6px; color: #fff; font-size: 1rem; }
+    .resource span { color: #b7c8d5; font-size: .92rem; line-height: 1.45; }
+
+    footer { margin-top: 44px; color: #9aafbd; font-size: .9rem; line-height: 1.6; }
+
+    @media (prefers-reduced-motion: reduce) {
+      *, *::before, *::after { scroll-behavior: auto !important; transition-duration: .01ms !important; }
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <header>
+      <div class="eyebrow">A learning links collection</div>
+      <h1>Nino Web</h1>
+      <p class="intro">A simple starting point for exploring trusted learning websites. Find tools for studying, math and science, reading and research, coding, and practical skills—all in one place.</p>
+    </header>
+
+    <aside class="notice">
+      <strong>Use these links responsibly.</strong> Nino Web is not an unblocker and does not change network settings. Whether a site opens depends on your school or network rules; ask a teacher or administrator if you need access for class.
+    </aside>
+
+    <section class="resource-section" aria-labelledby="study-heading">
+      <h2 id="study-heading">Study and courses</h2>
+      <div class="resource-grid">
+        <a class="resource" href="https://www.khanacademy.org/" target="_blank" rel="noopener noreferrer"><strong>Khan Academy</strong><span>Free lessons and practice across school subjects.</span></a>
+        <a class="resource" href="https://quizlet.com/" target="_blank" rel="noopener noreferrer"><strong>Quizlet</strong><span>Flashcards and study activities.</span></a>
+        <a class="resource" href="https://www.duolingo.com/" target="_blank" rel="noopener noreferrer"><strong>Duolingo</strong><span>Short, interactive language lessons.</span></a>
+        <a class="resource" href="https://www.ck12.org/" target="_blank" rel="noopener noreferrer"><strong>CK-12</strong><span>Free digital textbooks and STEM practice.</span></a>
+        <a class="resource" href="https://openstax.org/" target="_blank" rel="noopener noreferrer"><strong>OpenStax</strong><span>Free, peer-reviewed textbooks.</span></a>
+        <a class="resource" href="https://www.coursera.org/" target="_blank" rel="noopener noreferrer"><strong>Coursera</strong><span>Online courses from universities and organizations; some require payment.</span></a>
+        <a class="resource" href="https://www.edx.org/" target="_blank" rel="noopener noreferrer"><strong>edX</strong><span>Online courses from schools and institutions; some require payment.</span></a>
+        <a class="resource" href="https://ocw.mit.edu/" target="_blank" rel="noopener noreferrer"><strong>MIT OpenCourseWare</strong><span>Free course materials from MIT.</span></a>
+      </div>
+    </section>
+
+    <section class="resource-section" aria-labelledby="math-heading">
+      <h2 id="math-heading">Math and science</h2>
+      <div class="resource-grid">
+        <a class="resource" href="https://www.desmos.com/" target="_blank" rel="noopener noreferrer"><strong>Desmos</strong><span>Interactive graphing and math tools.</span></a>
+        <a class="resource" href="https://www.geogebra.org/" target="_blank" rel="noopener noreferrer"><strong>GeoGebra</strong><span>Dynamic geometry, graphing, and algebra tools.</span></a>
+        <a class="resource" href="https://phet.colorado.edu/" target="_blank" rel="noopener noreferrer"><strong>PhET</strong><span>Free interactive science and math simulations.</span></a>
+        <a class="resource" href="https://www.wolframalpha.com/" target="_blank" rel="noopener noreferrer"><strong>Wolfram|Alpha</strong><span>Computational answers and step-by-step topics.</span></a>
+        <a class="resource" href="https://www.nasa.gov/" target="_blank" rel="noopener noreferrer"><strong>NASA</strong><span>Space, Earth science, missions, and learning resources.</span></a>
+        <a class="resource" href="https://climatekids.nasa.gov/" target="_blank" rel="noopener noreferrer"><strong>NASA Climate Kids</strong><span>Climate science activities and explanations for young learners.</span></a>
+        <a class="resource" href="https://education.nationalgeographic.org/" target="_blank" rel="noopener noreferrer"><strong>National Geographic Education</strong><span>Geography, science, and exploration resources.</span></a>
+        <a class="resource" href="https://www.mathsisfun.com/" target="_blank" rel="noopener noreferrer"><strong>Math Is Fun</strong><span>Plain-language explanations and math practice.</span></a>
+      </div>
+    </section>
+
+    <section class="resource-section" aria-labelledby="reading-heading">
+      <h2 id="reading-heading">Reading and research</h2>
+      <div class="resource-grid">
+        <a class="resource" href="https://www.gutenberg.org/" target="_blank" rel="noopener noreferrer"><strong>Project Gutenberg</strong><span>Free ebooks that are in the public domain.</span></a>
+        <a class="resource" href="https://www.loc.gov/" target="_blank" rel="noopener noreferrer"><strong>Library of Congress</strong><span>Primary sources, collections, and research guides.</span></a>
+        <a class="resource" href="https://learninglab.si.edu/" target="_blank" rel="noopener noreferrer"><strong>Smithsonian Learning Lab</strong><span>Explore and create collections from Smithsonian resources.</span></a>
+        <a class="resource" href="https://www.pbslearningmedia.org/" target="_blank" rel="noopener noreferrer"><strong>PBS LearningMedia</strong><span>Classroom videos, interactives, and lesson materials.</span></a>
+        <a class="resource" href="https://www.britannica.com/" target="_blank" rel="noopener noreferrer"><strong>Encyclopedia Britannica</strong><span>Reference articles and background information.</span></a>
+        <a class="resource" href="https://www.docsteach.org/" target="_blank" rel="noopener noreferrer"><strong>DocsTeach</strong><span>Historical documents and activities from the U.S. National Archives.</span></a>
+        <a class="resource" href="https://www.commonlit.org/" target="_blank" rel="noopener noreferrer"><strong>CommonLit</strong><span>Reading passages and literacy activities.</span></a>
+        <a class="resource" href="https://www.readworks.org/" target="_blank" rel="noopener noreferrer"><strong>ReadWorks</strong><span>Reading comprehension materials for students and teachers.</span></a>
+      </div>
+    </section>
+
+    <section class="resource-section" aria-labelledby="skills-heading">
+      <h2 id="skills-heading">Coding and practical skills</h2>
+      <div class="resource-grid">
+        <a class="resource" href="https://code.org/" target="_blank" rel="noopener noreferrer"><strong>Code.org</strong><span>Beginner-friendly computer science lessons.</span></a>
+        <a class="resource" href="https://scratch.mit.edu/" target="_blank" rel="noopener noreferrer"><strong>Scratch</strong><span>Create and share stories, games, and animations with code.</span></a>
+        <a class="resource" href="https://www.freecodecamp.org/" target="_blank" rel="noopener noreferrer"><strong>freeCodeCamp</strong><span>Free lessons and projects for learning web development.</span></a>
+        <a class="resource" href="https://www.codecademy.com/" target="_blank" rel="noopener noreferrer"><strong>Codecademy</strong><span>Interactive programming courses; some features require payment.</span></a>
+        <a class="resource" href="https://www.typingclub.com/" target="_blank" rel="noopener noreferrer"><strong>TypingClub</strong><span>Practice touch typing with guided lessons.</span></a>
+        <a class="resource" href="https://edu.gcfglobal.org/en/" target="_blank" rel="noopener noreferrer"><strong>GCFGlobal</strong><span>Free tutorials on technology, math, reading, and career skills.</span></a>
+      </div>
+    </section>
+
+    <footer>Links go directly to the respective organizations' websites. Availability, accounts, and costs are set by each provider and your network administrator.</footer>
+  </main>
+</body>
+</html>
